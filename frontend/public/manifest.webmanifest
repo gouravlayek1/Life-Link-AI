@@ -1,0 +1,10 @@
+{
+  "name": "Life-Link AI",
+  "short_name": "Life-Link",
+  "start_url": "/m",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F1F2EE",
+  "theme_color": "#F1F2EE",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

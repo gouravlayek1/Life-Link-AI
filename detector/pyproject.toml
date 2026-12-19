@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lifelink-detector"
+version = "0.1.0"
+description = "Dashcam video -> accident incident reports for LIFE-LINK AI (rule engine + thin video glue)"
+requires-python = ">=3.11"
+dependencies = ["numpy", "opencv-python-headless", "httpx"]
+
+[project.optional-dependencies]
+yolo = ["ultralytics"]
+dev = ["pytest"]
+
+[project.scripts]
+lifelink-detector = "lifelink_detector.cli:main"
+
+[tool.setuptools]
+packages = ["lifelink_detector"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

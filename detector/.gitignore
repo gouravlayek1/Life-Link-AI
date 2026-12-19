@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+demo/*.mp4
+demo/*.avi
+*.egg-info/
